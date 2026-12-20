@@ -1,0 +1,13 @@
+{
+  "name": "SymCad",
+  "short_name": "SymCad",
+  "description": "SymCad mobile app — CAD sketching, parts and 3D models in 8 languages.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#07100f",
+  "theme_color": "#07100f",
+  "lang": "lv",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

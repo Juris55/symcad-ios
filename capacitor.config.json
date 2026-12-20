@@ -1,0 +1,32 @@
+{
+  "appId": "lv.symcad.app",
+  "appName": "SymCad",
+  "webDir": "www",
+  "backgroundColor": "#07100f",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": ["symcad.id.lv", "www.symcad.id.lv"]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "contentInset": "always",
+    "limitsNavigationsToAppBoundDomains": false,
+    "scrollEnabled": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "backgroundColor": "#07100f",
+      "showSpinner": false,
+      "launchAutoHide": true,
+      "launchShowDuration": 700
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#07100f"
+    }
+  }
+}
